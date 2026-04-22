@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="surnames.css">
+</head>
+<body>
+  <h1>Mr. Surname Blender</h1>
+  <div>
+    <span>Surname:</span>
+    <input id="surname" type="text" size="20">
+  </div>
+  <div>
+    <span>Font:</span>
+    <select id="font">
+      <option>Arial</option>
+      <option>Comic Sans MS</option>
+      <option>Times New Roman</option>
+    </select>
+  </div>
+  <div>
+    <span>Position:</span>
+    <input id="sequential" surname="pos" type="radio" value="seq" checked="checked"
+    />Sequential
+    <input id="random" surname="pos" type="radio" value="rand"/>Random
+    <input id="reverse" surname="pos" type="radio" value="rev"/>Reverse
+  </div>
+  <div>
+    <span>Color:</span>
+    <select id="color">
+      <option>Black</option>
+      <option>Red</option>
+      <option>Green</option>
+      <option>Blue</option>
+    </select>
+  </div>
+  <div>
+    <span>Font size:</span>
+    <input id="font-size" type="number" placeholder="font size" value="16"/>
+  </div>
+  <button id="blend-btn">Blend Now</button>
+  <button id="apply-style-btn">Apply Style</button>
+  <div id="output" style="position: relative; width: 400px; height: 200px; border: 1px solid #ccc;"></div>
+
+  <script src="surnames.js"></script>
+</body>
+</html>
